@@ -18,7 +18,7 @@ class UsersController < ApplicationController
   end
 
   def boost
-    @user.update(name: @user.name.upcase)
+    @user.update(name: @user.name.upcase) #updates user name to all uppercase when boosted
     #redirect_to users_path 
   end
 

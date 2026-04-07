@@ -9,7 +9,7 @@ class HomeController < ApplicationController
 	def contact
 		#redirect_to home_page_url -->this would redirect to the home page
 		@name = "Rebecca Manna"
-		@age = 21
+		@age = 22
 		#render "index"
 		#redirect_to home_page_url
 	end
